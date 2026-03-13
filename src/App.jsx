@@ -1,9 +1,9 @@
-import AppRoute from "./components/AppRoute";
+import AppRoute16 from "./assgn16/AppRoute16";
 
 const App = () => {
   return (
     <>
-      <AppRoute />
+      <AppRoute16 />
     </>
   );
 };

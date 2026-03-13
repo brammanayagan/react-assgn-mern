@@ -1,0 +1,25 @@
+import { Route, Routes } from "react-router-dom";
+import Login from "./pages/Login";
+import DashboardLayout from "./Layout/DashboardLayout";
+import DashboardHome from "./pages/DashboardHome";
+import Profile from "./pages/Profile";
+import Products from "./pages/Products";
+import ProductDetails from "./pages/ProductDetails";
+
+function AppRoute16() {
+  return (
+    <Routes>
+      <Route path="/" element={<Login />} />
+
+      <Route path="/dashboard" element={<DashboardLayout />}>
+        <Route index element={<DashboardHome />} />
+        <Route path="profile" element={<Profile />} />
+      </Route>
+
+      <Route path="/products" element={<Products />} />
+      <Route path="/products/:id" element={<ProductDetails />} />
+    </Routes>
+  );
+}
+
+export default AppRoute16;
